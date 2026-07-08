@@ -1,0 +1,59 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "source": [
+        "## Visualization Programming Practice\n",
+        "\n",
+        "This notebook provides an exercise on visualizing data using `Matplotlib` library. Follow the steps and replace `# YOUR CODE HERE #` placeholders and perform the following tasks:\n",
+        "\n",
+        "*   Understand the provided data.\n",
+        "*   Create a bar chart.\n",
+        "*   Customize the bar chart by accessing axis labels and plot title.\n",
+        "*   Display the chart using `plt.show()`"
+      ],
+      "metadata": {
+        "id": "S57Lggs3ZGS8"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import matplotlib.pyplot as plt\n",
+        "import numpy as np\n",
+        "\n",
+        "# Data\n",
+        "categories = [chr(ord('A') + int(x)) for x in np.random.randint(0, 26, 20)]\n",
+        "values = np.random.randint(10, 100, 20)\n",
+        "\n",
+        "# Create the bar chart\n",
+        "# YOUR CODE HERE #\n",
+        "\n",
+        "# Customize the chart\n",
+        "# YOUR CODE HERE #\n",
+        "\n",
+        "# Display the chart\n",
+        "# YOUR CODE HERE #"
+      ],
+      "metadata": {
+        "id": "8SFrCemvZX8u"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
